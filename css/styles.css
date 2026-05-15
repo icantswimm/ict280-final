@@ -1,0 +1,29 @@
+#logo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+body {
+    width: 100%;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    position: absolute;
+    max-width: 700px;
+    padding: 10px
+}
+
+nav {
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.background {
+    margin-bottom: 10px;
+}
