@@ -29,5 +29,80 @@
 				</div>
 			</div>
         </header>
+
+        <div class="background">
+			<div class="window glass active" style="max-width: 100%">
+				<div class="title-bar">
+					<div class="title-bar-text">Contact Us</div>
+				</div>
+				<div class="window-body has-space">
+                    <ul class="tree-view has-container">
+                        <li><strong>Email:</strong>
+                            <ul>
+                                <li>contact@greentechsolutions.com</li>
+                            </ul>
+                        </li>
+                        <li><strong>Phone:</strong>
+                            <ul>
+                                <li>(700) 123-4567</li>
+                            </ul>
+                        </li>
+                        <li><strong>Address:</strong>
+                            <ul>
+                                <li>
+                                    700 No Name St<br>
+                                    Chicago, Illinois, United States<br>
+                                    75757
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+				</div>
+			</div>
+		</div>
+
+        <div class="background">
+			<div class="window glass active" style="max-width: 100%">
+				<div class="title-bar">
+					<div class="title-bar-text">Contact Form</div>
+				</div>
+				<div class="window-body has-space">
+                    <form>
+                        <div class="group">
+                            <label for="name">Name</label>
+                            <input id="name" type="text" placeholder="First Last"></input>
+                        </div>
+                        <div class="group">
+                            <label for="email">Email</label>
+                            <input id="email" type="text" placeholder="name@example.com"></input>
+                        </div>
+                        <div class="group">
+                            <label for="phone">Phone (Optional)</label>
+                            <input id="phone" type="text" placeholder="123-456-7890"></input>
+                        </div>
+                        <fieldset>
+                            <legend>How should we contact you?</legend>
+                            <div>
+                                <input id="radio-email" type="radio" name="contact-pref">
+                                <label for="radio-email">Email</label>
+                            </div>
+                            <div>
+                                <input id="radio-text" type="radio" name="contact-pref">
+                                <label for="radio-text">Text</label>
+                            </div>
+                            <div>
+                                <input id="radio-call" type="radio" name="contact-pref">
+                                <label for="radio-call">Call</label>
+                            </div>
+                        </fieldset>
+                        <div class="group" style="margin-bottom: 10px">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="10" placeholder="Type message here..."></textarea>
+                        </div>
+                        <button>Submit</button>
+                        </form>
+				</div>
+			</div>
+		</div>
     </body>
 </html>

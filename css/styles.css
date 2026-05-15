@@ -27,3 +27,20 @@ nav {
 .background {
     margin-bottom: 10px;
 }
+
+.team-row {
+    display: flex;
+}
+
+.team-column {
+    flex: 50%;
+}
+
+.team-column img {
+    width: 100%;
+}
+
+#item-list img {
+    max-height: 200px;
+    max-width: 100%;
+}
